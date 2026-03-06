@@ -1,0 +1,66 @@
+
+:root {
+    --background: var(--color-ash-50);
+    --foreground: var(--color-ash-950);
+
+    --card-background: var(--color-ash-200);
+    --card-foreground: var(--color-ash-950);
+
+    --primary: var(--color-ocean-50);
+    --primary-foreground: var(--color-ocean-600);
+
+    --secondary: var(--color-ocean-400);
+    --secondary-foreground: var(--color-ocean-950);
+
+    --muted: var(--color-ash-100);
+    --muted-foreground: var(--color-ash-400);
+
+    --accent: var(--color-brand-white);
+    --accent-foreground: var(--color-ocean-950);
+
+    --border: var(--color-ocean-400);
+    --input: var(--color-ash-50);
+    --ring: var(--color-ocean-200);
+
+    --success: var(--color-green-600);
+    --success-foreground: var(--color-brand-white);
+
+    --warning: var(--color-tangerine-600);
+    --warning-foreground: var(--color-ash-900);
+
+    --destructive: var(--color-crimson-800);
+    --destructive-foreground: var(--color-brand-white);
+}
+
+.dark {
+    --background: var(--color-ash-950);
+    --foreground: var(--color-ash-50);
+
+    --card-background: var(--color-ash-950);
+    --card-foreground: var(--color-ash-200);
+
+    --primary: var(--color-ocean-600);
+    --primary-foreground: var(--color-ocean-50);
+
+    --secondary: var(--color-ocean-950);
+    --secondary-foreground: var(--color-ocean-400);
+
+    --muted: var(--color-ash-400);
+    --muted-foreground: var(--color-ash-100);
+
+    --accent: var(--color-ocean-950);
+    --accent-foreground: var(--color-brand-white);
+
+    --border: var(--color-ocean-400);
+    --input: var(--color-ash-50);
+    --ring: var(--color-ocean-200);
+
+    --success: var(--color-green-600);
+    --success-foreground: var(--color-brand-white);
+
+    --warning: var(--color-tangerine-600);
+    --warning-foreground: var(--color-ash-900);
+
+    --destructive: var(--color-crimson-800);
+    --destructive-foreground: var(--color-brand-white);
+}

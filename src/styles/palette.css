@@ -1,0 +1,38 @@
+
+:root {
+    --color-ocean-50: oklch(0.9684 0.016 289.93);
+    --color-ocean-100: oklch(0.9426 0.0283 292.41);
+    --color-ocean-200: oklch(0.8927 0.0547 290.98);
+    --color-ocean-300: oklch(0.8094 0.0982 290.58);
+    --color-ocean-400: oklch(0.7059 0.1562 291.14);
+    --color-ocean-500: oklch(0.5998 0.2139 289.73);
+    --color-ocean-600: oklch(0.5328 0.2425 289.89);
+    --color-ocean-700: oklch(0.4803 0.2377 288.9);
+    --color-ocean-800: oklch(0.4095 0.1999 289.32);
+    --color-ocean-900: oklch(0.372 0.1761 290.01);
+    --color-ocean-950: oklch(0.2771 0.1331 287.35);
+
+    --color-ash-50: oklch(0.896 0.007 286.262);
+    --color-ash-100: oklch(0.704 0.009 286.176);
+    --color-ash-200: oklch(0.574 0.006 286.207);
+    --color-ash-300: oklch(0.44 0.005 286.198);
+    --color-ash-400: oklch(0.334 0.007 286.018);
+    --color-ash-500: oklch(0.2739 0.0055 286.03);
+    --color-ash-700: oklch(0.2103 0.0059 285.89);
+    --color-ash-900: oklch(0.1647 0.0042 285.94);
+    --color-ash-950: oklch(0.1 0.004 17.77);
+
+    --color-crimson-500: oklch(0.6499 0.2349 32.61);
+    --color-crimson-600: oklch(0.6071 0.2366 30.48);
+    --color-crimson-800: oklch(0.5243 0.2078 29.54);
+    --color-crimson-900: oklch(0.4444 0.172 28.41);
+
+    --color-tangerine-400: oklch(0.735 0.185 53.83);
+    --color-tangerine-600: oklch(0.666 0.179 58.318);
+
+    --color-avocado-400: oklch(0.689 0.231 142.903);
+    --color-avocado-600: oklch(0.529 0.176 143.146);
+
+    --color-brand-white: #fff;
+    --color-brand-black: #000;
+}
